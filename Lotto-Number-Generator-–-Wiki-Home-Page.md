@@ -1,4 +1,4 @@
-Welcome to the 64294-66799-64293-66604-5 wiki!
+Welcome to the 64294-66799-64293-66604-66715 wiki!
 
 # Project Purpose:
 **A web application that allows users to generate random lotto numbers based on customizable rules.**
