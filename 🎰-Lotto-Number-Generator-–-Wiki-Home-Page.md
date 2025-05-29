@@ -98,6 +98,27 @@ The Vue frontend is component-driven and structured as follows:
 * Frontend: Vitest unit test setup is available
 * Backend: Pytest/unittest integration 
 
+# 📸 Screenshots & UI Preview:
+
+Below are screenshots showcasing the user interface and main components of the Lotto Number Generator application:
+
+**🎡 Spin Wheel Component:**
+This component animates and generates random lottery numbers when the user clicks the "Spin" button.
+
+**🔢 Number Tiles Display:**
+Displays the set of 6 random numbers in styled visual tiles.
+
+**📊 Statistics Card**
+Shows real-time statistics such as:
+
+1. Total number of draws
+1. Draws in the last 24 hours
+1. Most frequently drawn number
+
+![11](https://github.com/user-attachments/assets/19270c7b-c334-4bdc-92c0-6b8e59d67ec4)
+![22](https://github.com/user-attachments/assets/a27d95db-92ba-4391-96f6-9514437f8daa)
+
+
 # ✅ Summary:
 
 * **Frontend:** Vue 3 + Vuetify SPA hosted locally on port 5173
