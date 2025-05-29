@@ -4,16 +4,18 @@
 
  
 
-# Project Purpose:
-**A web application that allows users to generate random lotto numbers based on customizable rules.**
+# 📌 Project Purpose:
+**Lotto Number Generator is a full-stack web application that generates random lottery numbers for users, saves the results in a database, and provides real-time statistics.**
 
 
-# Requirements:
+# 🎯 Objectives
 
-* Number Generation
-* Customization
-* User Interface
-* History and Statistics
+* Generate 6 random lottery numbers per draw
+* Save each draw with timestamps
+* Provide statistics such as:
+* Number of draws in the last 24 hours
+* Total number of draws
+* Most frequently drawn numbers
 
 # Architectural:
 
