@@ -54,6 +54,12 @@ The application follows the MVC (Model-View-Controller) design pattern:
 `created_at = models.DateTimeField(auto_now_add=True)`
 
 
+# 🔗 API Endpoints
 
 
+# Method                # Endpoint                             # Description
 
+> GET         ---      /api/generate/       ---       Generates and saves a new set of numbers
+
+> GET         ---      /api/stats/          ---        Returns statistics from the last 24h & all-time
+         
