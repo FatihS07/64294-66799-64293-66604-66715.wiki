@@ -1,4 +1,4 @@
- # Welcome to the 🎰 Lotto Number Generator
+ # Welcome to the Lotto Number Generator  🎰 
 
 **64294(Fatih Sanlı)-66799(Emir Akyer)-64293(Sarkhan Rahimov)-66604(Ali Valiyev)-66715(Shahin Feyzizade)**
 
