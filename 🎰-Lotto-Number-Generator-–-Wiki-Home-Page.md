@@ -30,18 +30,19 @@ The application follows the MVC (Model-View-Controller) design pattern:
 
 ## Backend
 
-1. Python 3.x
-1. Django 5.0
-1. Django REST Framework
-1. SQLite (PostgreSQL compatible)
-1. CORS support with corsheaders middleware
+1. **Framework:** Django 5.0
+1. **Database:** SQLite (PostgreSQL compatible)
+1. **API:** Django REST Framework
+1. **Security:** CORS & CSRF protection for frontend integration
 
 ## Frontend
 
-1. Vue 3
-1. Vuetify 3
-1. Vite
-1. TypeScript
+1. **Framework:** Vue 3 + TypeScript
+1. **UI Library:** Vuetify 3
+1. **Bundler:** Vite
+1. **Communication:** Proxy-configured REST API calls to Django backend
+1. **Testing:** Vitest for unit tests
+
 
 # 🗃️ Database Model:
 
