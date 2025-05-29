@@ -55,7 +55,7 @@ The application follows the MVC (Model-View-Controller) design pattern:
 `created_at = models.DateTimeField(auto_now_add=True)`
 
 
-# 🔗 API Endpoints
+# 🔗 API Endpoints:
 
 
 ##  Method         ---        Endpoint       ---                       Description
@@ -65,7 +65,7 @@ The application follows the MVC (Model-View-Controller) design pattern:
 > GET         ---      /api/stats/          ---        Returns statistics from the last 24h & all-time
  
         
-# 💻 Frontend Structure
+# 💻 Frontend Structure:
 
 The Vue frontend is component-driven and structured as follows:
 
@@ -87,15 +87,21 @@ The Vue frontend is component-driven and structured as follows:
 * vite.config.ts – Proxy configuration for backend communication
 
 
-# 🔐 Security Features
+# 🔐 Security Features:
 
 * CORS enabled for localhost:5173
 * CSRF trusted origins configured
 * Recommended: DEBUG=False for production
 
-# 🧪 Testing Strategy
+# 🧪 Testing Strategy:
 
 * Frontend: Vitest unit test setup is available
 * Backend: Pytest/unittest integration 
 
+# ✅ Summary:
+
+* **Frontend:** Vue 3 + Vuetify SPA hosted locally on port 5173
+* **Backend:** Django 5.0 app running on port 8000
+* **Communication:** Handled via RESTful API and CORS middleware
+* **Architecture:** Clear MVC structure (Model = LottoDraw, Views = API, Controller = URL dispatching)
 
