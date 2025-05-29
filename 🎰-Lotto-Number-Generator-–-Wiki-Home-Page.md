@@ -95,6 +95,6 @@ The Vue frontend is component-driven and structured as follows:
 # 🧪 Testing Strategy
 
 * Frontend: Vitest unit test setup is available
-* Backend: Pytest/unittest integration can be added
+* Backend: Pytest/unittest integration 
 
 
