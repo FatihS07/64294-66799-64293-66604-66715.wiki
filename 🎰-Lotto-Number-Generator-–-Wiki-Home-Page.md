@@ -57,9 +57,44 @@ The application follows the MVC (Model-View-Controller) design pattern:
 # 🔗 API Endpoints
 
 
-# Method                # Endpoint                             # Description
+##  Method         ---        Endpoint       ---                       Description
 
 > GET         ---      /api/generate/       ---       Generates and saves a new set of numbers
 
 > GET         ---      /api/stats/          ---        Returns statistics from the last 24h & all-time
-         
+ 
+        
+# 💻 Frontend Structure
+
+The Vue frontend is component-driven and structured as follows:
+
+
+* src/components/
+
+* TheSpinWheel.vue – Animation for number generation
+
+* TheNumberTiles.vue – Display of generated numbers
+
+* StatsCard.vue – Shows statistical data
+
+* ToggleTheme.vue – Switch between dark/light modes
+
+* src/views/GameView.vue – Main page
+
+* services/lottoService.ts – Handles API calls
+
+* vite.config.ts – Proxy configuration for backend communication
+
+
+# 🔐 Security Features
+
+* CORS enabled for localhost:5173
+* CSRF trusted origins configured
+* Recommended: DEBUG=False for production
+
+# 🧪 Testing Strategy
+
+* Frontend: Vitest unit test setup is available
+* Backend: Pytest/unittest integration can be added
+
+
