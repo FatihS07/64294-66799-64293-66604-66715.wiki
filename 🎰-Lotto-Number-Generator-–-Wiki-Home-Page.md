@@ -115,14 +115,10 @@ Shows real-time statistics such as:
 1. Draws in the last 24 hours
 1. Most frequently drawn number
 
-![11](https://github.com/user-attachments/assets/19270c7b-c334-4bdc-92c0-6b8e59d67ec4)
-![22](https://github.com/user-attachments/assets/a27d95db-92ba-4391-96f6-9514437f8daa)
 
 **🌗 Theme Toggle:**
 Allows switching between light and dark modes for a personalized experience.
 
-![33](https://github.com/user-attachments/assets/c8bb42b7-9d57-43e8-8d47-b466d948bd73)
-![44](https://github.com/user-attachments/assets/facd7bd0-9646-4525-80da-ccf7d109ad0e)
 
 
 
