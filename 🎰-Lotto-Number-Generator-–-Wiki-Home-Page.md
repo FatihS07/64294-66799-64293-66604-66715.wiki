@@ -119,6 +119,13 @@ Shows real-time statistics such as:
 **🌗 Theme Toggle:**
 Allows switching between light and dark modes for a personalized experience.
 
+![11](https://github.com/user-attachments/assets/7a4a3359-1870-4bce-baf9-70ff6c2c2027)
+![22](https://github.com/user-attachments/assets/5c857353-9e8e-4b87-898b-6db69577e8d7)
+![33](https://github.com/user-attachments/assets/43d8d4e5-cb88-43bb-aef0-7471531b43da)
+![44](https://github.com/user-attachments/assets/2bba1a51-c397-4a9b-98cb-2919e67762f4)
+
+https://github.com/user-attachments/assets/99d58b3d-7cfa-49cf-ae0e-b7b1a43c25cb
+
 
 
 
